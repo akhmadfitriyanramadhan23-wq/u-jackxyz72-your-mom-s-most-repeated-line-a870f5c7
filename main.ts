@@ -6,6 +6,10 @@
 // not to come back claiming she forgot to eat again.
 // One line only, 1-200 characters, plain text, no list, no paragraph.
 //
+// Revision note (worker session, 10 Dec 2026): header documentation added
+// after the first verification run — the entry line itself is unchanged
+// (185 characters, verified byte-identical output before and after).
+//
 // Run with: node main.ts  (Node.js 22.18+, standard library only)
 // Output: /output/entry.txt — exactly one line plus a trailing newline.
 
