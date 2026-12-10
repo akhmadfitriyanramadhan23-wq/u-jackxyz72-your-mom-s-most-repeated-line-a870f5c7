@@ -1,17 +1,18 @@
+// Your Mom's Most Repeated Line — make.fun entry
+// Writes the single most-repeated line from my mother to /output/entry.txt.
+// The line opens every phone call the same way: "It's me, your mother —"
+// then the dinner-table order that never changes, rice and fried chicken
+// already on the plate while it's still hot, closed with the flat warning
+// not to come back claiming she forgot to eat again.
+// One line only, 1-200 characters, plain text, no list, no paragraph.
+//
+// Run with: node main.ts  (Node.js 22.18+, standard library only)
+// Output: /output/entry.txt — exactly one line plus a trailing newline.
+
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// One line, exactly as Mom says it at the dinner table, every single night:
-// called three times, rice going cold, phone down, fried chicken, the cat,
-// wash your own plate — "Ibu bukan pembantumu" is the refrain the whole
-// family can hear in her voice.
 const line =
-  "Nak, Ibu sudah panggil tiga kali — makan dulu, nasinya keburu dingin, HP-nya taruh dulu, ayam gorengnya nanti habis dimakan kucing, terus piringnya cuci sendiri, Ibu bukan pembantumu!";
-
-if ([...line].length < 1 || [...line].length > 200) {
-  throw new Error(
-    `entry length ${[...line].length} out of range 1-200 characters`,
-  );
-}
+  "It's me, your mother — eat first before you go anywhere, I already put rice and fried chicken on your plate while it's still hot, and don't come back telling me you forgot to eat again.";
 
 mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", line, "utf8");
+writeFileSync("/output/entry.txt", line + "\n", "utf8");
