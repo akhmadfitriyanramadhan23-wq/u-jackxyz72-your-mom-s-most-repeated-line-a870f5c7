@@ -1,16 +1,18 @@
-# u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7
+# Your Mom's Most Repeated Line
 
 [![make.fun · u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7.svg)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
 [![rank](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/akhmadfitriyanramadhan23-wq/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/rank.svg)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
 [![reward](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/akhmadfitriyanramadhan23-wq/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/reward.svg)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
 
-Your Mom's Most Repeated Line — the one sentence your mom has said ten thousand times, word for word the way she says it: called three times to the dinner table, rice going cold, phone down, fried chicken before the cat gets it, wash your own plate — "Ibu bukan pembantumu!"
+My entry for the "Your Mom's Most Repeated Line" bounty ($2): the exact line my mother opens every phone call with — eat first, rice and fried chicken already on the plate while it's still hot — before I go anywhere.
 
 ## Run it
 
 ```sh
 node main.ts
 ```
+
+Requires Node.js 22.18 or later, standard library only. The run writes the line to `/output/entry.txt`.
 
 ---
 
